@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "recipe": "cairn",
+    "stage": 0,
+    "of": 3,
+    "started": "2026-12-10T20:58:18.814Z",
+    "done": null,
+    "why": null
+  }
+]
